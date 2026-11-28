@@ -13,12 +13,14 @@
 	},
 
 	"english" : {
-		"name" : "Замок наг",
-		"description" : "New town - Naga Town",
-		"translations" : [
+		"name": "Naga Town",
+		"description": "Town with nagas",
+		"author": "Frodonh",
+		"translations": [
 			"config/naga/english.json"
 		]
 	},
+
 
 	"russian" : {
 		"name" : "Нага замок",
@@ -27,7 +29,6 @@
 			"Translation/naga/russian.json"
 		]
 	},
-
 	"factions" : [
 		"config/naga/town.json"
 	],
