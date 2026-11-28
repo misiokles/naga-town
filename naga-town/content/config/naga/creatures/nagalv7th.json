@@ -94,11 +94,7 @@
 				"valueType" : "BASE_NUMBER",
 				"val" : 2
 			},
-			"castsMisfortune" : {
-				"type" : "ENCHANTED",
-				"subtype" : "spell.nagabarb",
-				"val" : 1
-			},
+			"castsMisfortune" : {"type": "COMBAT_EVENT_TRIGGER", "subtype": "enchanted", "val": 1, "addInfo": {"spell": "spell.nagabarb", "massive": false}},
 			"waterImmunity" : {
 				"type" : "NEGATIVE_EFFECTS_IMMUNITY",
 				"subtype" : "water"

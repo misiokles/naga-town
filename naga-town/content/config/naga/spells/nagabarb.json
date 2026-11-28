@@ -38,11 +38,7 @@
 					"smart" : true
 				},
 				"effects" : {
-					"fireShield" : {
-						"type" : "FIRE_SHIELD",
-						"duration" : "PERMANENT",
-						"val" : 20
-					}
+					"fireShield" : {"type": "COMBAT_EVENT_TRIGGER", "duration": "PERMANENT", "val": 20, "subtype": "fireShield", "addInfo": {}}
 				}
 			},
 			"none" : {},

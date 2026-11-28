@@ -1,9 +1,15 @@
 {
+	"changelog" : {
+		"1.0.3" : [
+			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MIN -> AT_MOST.",
+			"Migrated Enchanted, Fire Shield to COMBAT_EVENT_TRIGGER definitions."
+		]
+	},
 	"name" : "Naga Town",
 	"description" : "Naga town",
 	"author" : "美术大师：Luckiplus    制作总监：Luckiplus    技能设计：Luckiplus    平衡调整：吓死蛮牛  红枫居士",
 	"contact" : "东方秘境1群:1049463408",
-	"version" : "1.0.2",
+	"version" : "1.0.3",
 	"modType" : "Town",
 	"language" : "russian",
 
