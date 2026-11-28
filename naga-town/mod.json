@@ -19,14 +19,13 @@
 	},
 
 	"english" : {
-		"name": "Naga Town",
-		"description": "Town with nagas",
-		"author": "Frodonh",
-		"translations": [
+		"name" : "Naga Town",
+		"description" : "Town with nagas",
+		"author" : "Frodonh",
+		"translations" : [
 			"config/naga/english.json"
 		]
 	},
-
 
 	"russian" : {
 		"name" : "Нага замок",
