@@ -1,5 +1,7 @@
 {
 	"naga-town:naga" : {
-		"nativeTerrain" : [ "nagashallows" ]
+		"nativeTerrain" : [
+			"nagashallows"
+		]
 	}
 }

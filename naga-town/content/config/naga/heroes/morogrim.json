@@ -45,7 +45,13 @@
 				"nagalv6th_upgrade" : {
 					"addInfo" : "creature.nagalv6th",
 					"type" : "SPECIAL_UPGRADE",
-					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.nagalv6up", "includeUpgrades" : false } ]
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "creature.nagalv6up",
+							"includeUpgrades" : false
+						}
+					]
 				}
 			}
 		}

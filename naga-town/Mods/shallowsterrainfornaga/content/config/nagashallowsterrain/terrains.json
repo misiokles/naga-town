@@ -20,7 +20,9 @@
 		"rockTerrain" : "rock",
 		"shortIdentifier" : "sh",
 		"type" : [],
-		"allowedLayers" : [ "surface" ],
+		"allowedLayers" : [
+			"surface"
+		],
 		"grailRumor" : "in the shallows",
 		"battleFields" : [
 			"nagashallows",
