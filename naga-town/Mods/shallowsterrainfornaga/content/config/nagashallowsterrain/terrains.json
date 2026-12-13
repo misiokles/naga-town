@@ -19,9 +19,9 @@
 		"river" : "nagaunderwatertrench",
 		"rockTerrain" : "rock",
 		"shortIdentifier" : "sh",
-		"type" : [
-			"SURFACE"
-		],
+		"type" : [],
+		"allowedLayers" : [ "surface" ],
+		"grailRumor" : "in the shallows",
 		"battleFields" : [
 			"nagashallows",
 			"nagashallows2",

@@ -1,5 +1,7 @@
 {
+	"compatibility" : { "min" : "1.8.0" },
 	"changelog" : {
+		"1.0.4" : ["VCMI 1.8 compatibility and archival configuration cleanup.", "Migrated deprecated combat triggers to Battle Events.", "Updated legacy creature upgrade rules.", "Updated native terrain configuration.", "Updated legacy spell effect definitions."],
 		"1.0.3" : [
 			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MIN -> AT_MOST.",
 			"Migrated Enchanted, Fire Shield to COMBAT_EVENT_TRIGGER definitions."
@@ -9,7 +11,7 @@
 	"description" : "Naga town",
 	"author" : "美术大师：Luckiplus    制作总监：Luckiplus    技能设计：Luckiplus    平衡调整：吓死蛮牛  红枫居士",
 	"contact" : "东方秘境1群:1049463408",
-	"version" : "1.0.3",
+	"version" : "1.0.4",
 	"modType" : "Town",
 	"language" : "russian",
 

@@ -37,35 +37,55 @@
 				"targetModifier" : {
 					"smart" : true
 				},
-				"effects" : {
-					"fireShield" : {
-						"type" : "COMBAT_EVENT_TRIGGER",
-						"duration" : "PERMANENT",
-						"val" : 20,
-						"subtype" : "fireShield",
-						"addInfo" : {}
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"fireShield" : {
+								"type" : "BATTLE_EVENT_TRIGGER",
+								"duration" : "PERMANENT",
+								"val" : 20,
+								"subtype" : "fireShield",
+								"addInfo" : {}
+							}
+						}
 					}
 				}
 			},
 			"none" : {},
 			"basic" : {
-				"effects" : {
-					"fireShield" : {
-						"val" : 30
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"fireShield" : {
+								"val" : 30
+							}
+						}
 					}
 				}
 			},
 			"advanced" : {
-				"effects" : {
-					"fireShield" : {
-						"val" : 40
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"fireShield" : {
+								"val" : 40
+							}
+						}
 					}
 				}
 			},
 			"expert" : {
-				"effects" : {
-					"fireShield" : {
-						"val" : 50
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"fireShield" : {
+								"val" : 50
+							}
+						}
 					}
 				}
 			}

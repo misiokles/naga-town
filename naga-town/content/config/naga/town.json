@@ -7,7 +7,7 @@
 			"130px" : "naga/creature-bg-130px"
 		},
 		"name" : "娜迦",
-		"nativeTerrain" : "grass",
+		"nativeTerrain" : [ "grass" ],
 		"puzzleMap" : {
 			"prefix" : "naga/puzzle-map/",
 			"pieces" : [

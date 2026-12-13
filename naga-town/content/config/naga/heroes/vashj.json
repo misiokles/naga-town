@@ -47,12 +47,12 @@
 				"nagalv4th_upgrade" : {
 					"addInfo" : "creature.nagalv4th",
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.nagalv4up"
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.nagalv4up", "includeUpgrades" : false } ]
 				},
 				"nagalv4th_upgrade2" : {
 					"addInfo" : "creature.nagalv4th",
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "creature.nagalv4th1"
+					"limiters" : [ { "type" : "CREATURE_TYPE_LIMITER", "creature" : "creature.nagalv4th1", "includeUpgrades" : false } ]
 				}
 			}
 		}
